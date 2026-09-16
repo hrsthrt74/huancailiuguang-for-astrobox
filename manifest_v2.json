@@ -3,7 +3,7 @@
     "id": "979808744000",
     "restype": "watchface",
     "name": "幻彩流光",
-    "description": "「多彩」的玻璃流光质感表盘——幻彩流光\n\n- 支持全设备\n\n- 亮色系 / 浅色系 自由切换，共 16 种配色\n\n- DIY 版还可自定义壁纸\n\n- 富有质感的数字\n\n- 显示电量信息\n\n- AOD 数据不阉割",
+    "description": "「多彩」的玻璃流光质感表盘——幻彩流光\n\n- 支持全设备\n\n- 亮色系 / 浅色系 自由切换，共 16 种配色\n\n- DIY 版还可自定义壁纸\n\n- 富有质感的数字\n\n- 显示电量信息\n\n- AOD 数据不阉割\n\n- 【新】现已支持 小米手环 11",
     "preview": [
       "media/perviewA0.png",
       "media/perviewA1.png",
@@ -24,11 +24,6 @@
       "title": "交流群",
       "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=g6XligIthhyyHK3vdtJERLTHuHcL6FA18DTvcoHFtgBdZ4F3IyuLPtM/VoFF9euZ&busi_data=eyJncm91cENvZGUiOiI2MDg4MTE0MDciLCJ0b2tlbiI6ImYrdW1JYnhDU3BxUk1QSnVWdFVjQW9VbUN4dmdnam5MT05XK1gwVHNVUVVEd3J1U1ltNUY5bnphK3Bud0Q0MEgiLCJ1aW4iOiIxOTMwMDA5NjEifQ==&data=GeoMiGtLNaqPTer1fWNZqL5-4PXgigAMUJWTgD-AYmWOMTqTd6eCT_PX2aqATThqF-9KaXVPULmjwDyUkSzqKw&svctype=4&tempid=h5_group_info",
       "icon": "chat-circle"
-    },
-    {
-      "title": "支持我",
-      "url": "https://ifdian.net/a/hrsthrt74",
-      "icon": "hand-heart"
     }
   ],
   "downloads": {
@@ -75,6 +70,16 @@
     "xmws4": {
       "version": "1.0",
       "file_name": "downloads/幻彩流光 for S4 v1.0 by hrsthrt74.bin"
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/幻彩流光 for Band11 v1.0 by hrsthrt74-xmb11.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/幻彩流光 for Band11 v1.0 by hrsthrt74-xmb11nfc.bin",
+      "versionCode": 65536
     }
   },
   "ext": {
