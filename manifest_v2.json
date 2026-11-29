@@ -3,7 +3,7 @@
     "id": "979808744000",
     "restype": "watchface",
     "name": "幻彩流光",
-    "description": "「多彩」的玻璃流光质感表盘——幻彩流光\n\n- 支持全设备\n\n- 亮色系 / 浅色系 自由切换，共 16 种配色\n\n- DIY 版还可自定义壁纸\n\n- 富有质感的数字\n\n- 显示电量信息\n\n- AOD 数据不阉割\n\n- 【新】现已支持 小米手环 11",
+    "description": "「多彩」的玻璃流光质感表盘——幻彩流光\n\n- 支持全设备\n\n- 亮色系 / 浅色系 自由切换，共 16 种配色\n\n- DIY 版还可自定义壁纸\n\n- 富有质感的数字\n\n- 显示电量信息\n\n- AOD 数据不阉割\n\n- 【新】RW v1.1可选数字【原大小 / 大数字】",
     "preview": [
       "media/perviewA0.png",
       "media/perviewA1.png",
@@ -28,16 +28,37 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0",
-      "file_name": "downloads/幻彩流光 for RW v1.0 by hrsthrt74.bin"
+      "version": "1.1.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65792,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "【RW】可选数字【原大小 / 大数字】"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "1.0",
-      "file_name": "downloads/幻彩流光 for RW v1.0 by hrsthrt74.bin"
+      "version": "1.1.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65792,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "【RW】可选数字【原大小 / 大数字】"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.0",
-      "file_name": "downloads/幻彩流光 for RW v1.0 by hrsthrt74.bin"
+      "version": "1.1.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65792,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "【RW】可选数字【原大小 / 大数字】"
+        }
+      ]
     },
     "xmb10": {
       "version": "1.0",
@@ -79,6 +100,11 @@
     "xmb11nfc": {
       "version": "1.0.0",
       "file_name": "downloads/幻彩流光 for Band11 v1.0 by hrsthrt74-xmb11nfc.bin",
+      "versionCode": 65536
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmws541.bin",
       "versionCode": 65536
     }
   },
